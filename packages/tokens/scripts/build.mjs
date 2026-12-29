@@ -239,7 +239,7 @@ p.lead{color:var(--ac-color-on-surface-variant);margin:0}
 .chip{height:56px;border-radius:8px;border:1px solid var(--ac-color-outline-2);overflow:hidden;background:repeating-conic-gradient(#e6e6e6 0 25%,#fff 0 50%) 0 0/12px 12px}.chip span{display:block;height:100%}
 .ty{padding:12px 0;border-bottom:1px solid var(--ac-color-outline-1);display:flex;flex-direction:column;gap:4px}
 .sp{display:flex;align-items:center;gap:12px;padding:4px 0}.sp code{width:160px;font-size:12px}.sp span{height:12px;background:var(--ac-color-primary);border-radius:2px}
-.box{height:64px;border:1px solid var(--ac-color-outline-4);background:var(--ac-color-surface-container-lowest)}.box.sh{border-color:transparent;border-radius:12px}
+.box{height:64px;border:1px solid var(--ac-color-outline-4);background:var(--ac-color-surface-container)}.box.sh{border-color:transparent;border-radius:12px}
 table{border-collapse:collapse}th,td{text-align:left;padding:8px 16px;border-bottom:1px solid var(--ac-color-outline-1)}
 </style></head><body>
 <h1>Acviss tokens</h1><p class="lead">Generated from src/tokens.json. Every swatch below is drawn with the real CSS variable shown under it.</p>

@@ -235,7 +235,7 @@ export class AcTab extends LitElement {
         border-bottom-color: var(--ac-color-primary);
       }
       .underline:hover:not(:disabled):not(.selected) {
-        background: var(--ac-color-surface-container-high);
+        background: var(--ac-color-surface-container-lowest);
       }
       .underline:active:not(:disabled):not(.selected) {
         background: var(--ac-color-control-track);
@@ -254,7 +254,7 @@ export class AcTab extends LitElement {
         background: var(--ac-color-primary-container);
       }
       .filled {
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
       }
       .filled.selected {
         background: var(--ac-color-primary);

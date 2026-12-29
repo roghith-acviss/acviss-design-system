@@ -221,9 +221,9 @@ export function Typography() {
   const hex = (n: string) =>
     colourRoles().find((x) => x.name === `--ac-color-${n}`)?.resolved ?? '#000000';
   const pairs: [string, string, string][] = [
-    ['surface-container-lowest', 'on-surface', 'Primary text'],
-    ['surface-container-lowest', 'on-surface-variant', 'Secondary text'],
-    ['surface-container-lowest', 'primary', 'Links'],
+    ['surface-container', 'on-surface', 'Primary text'],
+    ['surface-container', 'on-surface-variant', 'Secondary text'],
+    ['surface-container', 'primary', 'Links'],
     ['background', 'on-surface-variant', 'Secondary text on the page'],
   ];
   return (
@@ -1330,7 +1330,7 @@ export function Elevation() {
       <p>Show a layer with colour instead of a shadow, and dim the page behind a drawer:</p>
       <CodeBlock
         lang="css"
-        code={`.panel { background: var(--ac-color-surface-container-high); }
+        code={`.panel { background: var(--ac-color-surface-container-lowest); }
 
 .backdrop { background: var(--ac-color-scrim); }`}
       />

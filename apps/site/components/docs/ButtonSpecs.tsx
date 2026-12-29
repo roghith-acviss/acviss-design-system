@@ -57,7 +57,7 @@ function stateStyle(variant: Variant, state: string): CSSProperties | undefined 
     if (state === 'pressed') s.boxShadow = 'none';
     if (variant === 'tonal') s.color = 'var(--ac-color-on-primary-container)';
     if (variant === 'text') {
-      s.background = 'var(--ac-color-surface-container-lowest)';
+      s.background = 'var(--ac-color-surface-container)';
       s.borderColor = 'var(--ac-color-primary)';
     }
     return s;
@@ -408,7 +408,7 @@ export default function ButtonSpecs() {
             <tr>
               <th scope="row">Outline</th>
               <td>
-                <Swatch token="color-surface-container-lowest" />
+                <Swatch token="color-surface-container" />
               </td>
               <td>
                 <Swatch token="color-primary" />

@@ -16,7 +16,7 @@
   flex-direction: column;
   box-sizing: border-box;
   max-width: 100vw;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-inline-start: var(--ac-border-width-default) solid var(--ac-color-outline-3);
   font-family: var(--ac-font-family);
   box-shadow: var(--ac-shadow-down-2xl);

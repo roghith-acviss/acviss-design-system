@@ -3155,7 +3155,7 @@
   box-sizing: border-box;
   width: 400px;
   height: 260px;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: 1px solid var(--ac-color-outline-3);
   font-family: var(--ac-font-family);
 }
@@ -3474,7 +3474,7 @@
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-md);
   overflow: hidden;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-ex__preview {
   min-height: 120px;
@@ -3603,7 +3603,7 @@
   top: calc(var(--dx-top) + 56px);
   z-index: 3;
   margin: var(--ac-space-16) 0 var(--ac-space-24);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-md);
   overflow: hidden;
@@ -3622,7 +3622,7 @@
   padding: 3px 8px;
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-xs);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-neutral-800);
   cursor: pointer;
 }
@@ -3688,7 +3688,7 @@
   padding: 7px 10px;
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-xs);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-neutral-900);
 }
 .dx-pp__switch {
@@ -3741,7 +3741,7 @@
   padding: 5px 14px;
   border-radius: 999px;
   border: 1px solid var(--dx-line);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-neutral-800);
   font-size: 14px;
   text-decoration: none;
@@ -3850,7 +3850,7 @@
   justify-content: center;
   border-radius: 50%;
   border: 1.5px solid var(--ac-color-primary);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-primary-700);
   font-size: 13px;
   font-weight: 600;
@@ -4061,7 +4061,7 @@
   list-style: none;
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-md);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   box-shadow: var(--ac-shadow-down-md);
 }
 .dx-res__menu li {
@@ -4125,7 +4125,7 @@
   width: min(100%, 460px);
   padding: var(--ac-space-24);
   border-radius: var(--ac-radius-lg, 16px);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   box-shadow: var(--ac-shadow-down-md);
 }
 .dx-bhero__card b {
@@ -4150,7 +4150,7 @@
   border: 0;
   border-radius: 999px;
   background: var(--ac-color-surface);
-  box-shadow: 0 0 0 6px var(--ac-color-surface-container-lowest);
+  box-shadow: 0 0 0 6px var(--ac-color-surface-container);
 }
 .dx-tabs--toc .dx-tabs__list button {
   flex: 1 1 0;
@@ -4408,7 +4408,7 @@
   flex-direction: column;
   box-sizing: border-box;
   border-radius: var(--ac-radius-xl, 16px);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: 1px solid var(--ac-color-outline-3);
   box-shadow: var(--ac-shadow-down-3xl);
   font-family: var(--ac-font-family);
@@ -4563,7 +4563,7 @@
   max-width: 920px;
   border: 1px solid var(--ac-color-neutral-200);
   border-radius: var(--ac-radius-2xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   box-shadow: var(--ac-shadow-down-md);
 }
 .hx-cols {
@@ -4576,7 +4576,7 @@
   padding: var(--ac-space-16);
   border: 1px solid var(--ac-color-neutral-200);
   border-radius: var(--ac-radius-2xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .hx-checks {
   display: grid;
@@ -4602,7 +4602,7 @@
   padding: var(--ac-space-24);
   border: 1px solid var(--ac-color-neutral-200);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .hx-stat small {
   color: var(--ac-color-neutral-700);
@@ -4620,7 +4620,7 @@
 .hx-list {
   border: 1px solid var(--ac-color-neutral-200);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .hx-li {
   display: flex;
@@ -4696,7 +4696,7 @@
   width: 640px;
   display: flex;
   flex-direction: column;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .hx-drawer__head,
 .hx-drawer__foot {
@@ -5023,7 +5023,7 @@
   padding: var(--ac-space-12) var(--ac-space-16);
   border: 1px solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-lg);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .hw-chiprow__l {
   margin-right: var(--ac-space-4);
@@ -5045,7 +5045,7 @@
   left: 0;
   width: 360px;
   padding: var(--ac-space-8) 0;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: 1px solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xs);
   box-shadow: var(--ac-shadow-down-md);
@@ -5158,7 +5158,7 @@
 /* ===== Hero scenes for pages that are not components ===== */
 .dx-pscene {
   padding: var(--ac-space-32) var(--ac-space-32) 0;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .ps {
   font-family: var(--ac-font-family);
@@ -5290,7 +5290,7 @@
   place-items: center;
   height: 100px;
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 /* icons */
 .ps-icons {
@@ -5323,7 +5323,7 @@
   padding: 20px;
   border: 1px solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   box-shadow: var(--ac-shadow-down-md);
 }
 .ps-theme__card > div,
@@ -5345,7 +5345,7 @@
   padding: 16px 20px;
   border: 1px solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .ps-list p {
   display: grid;
@@ -5415,7 +5415,7 @@
   padding: 20px;
   border: 1px solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .ps-dd__card p {
   margin: 8px 0 0;
@@ -5511,7 +5511,7 @@
   background: var(--ac-color-primary-50);
 }
 .ps-tok__sh {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .ps-tok__pre b {
   font-weight: 500;
@@ -5681,7 +5681,7 @@
   padding: 18px 20px;
   border: 1px solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .ps-log p {
   display: flex;
@@ -5735,7 +5735,7 @@
   padding: 12px 16px;
   border: 1px solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .ps-iconscene__brand i {
   display: grid;
@@ -6211,7 +6211,7 @@
   margin: var(--ac-space-16) 0 var(--ac-space-24);
   padding: var(--ac-space-12) var(--ac-space-16);
   border-radius: var(--ac-radius-md);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: 1px solid var(--dx-line);
 }
 .dx-why b {
@@ -6242,7 +6242,7 @@
   padding: 16px;
   border: 1px solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .ps-why i {
   display: grid;
@@ -6272,7 +6272,7 @@
   padding: var(--ac-space-20);
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-md);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-arch__col {
   display: grid;
@@ -6355,7 +6355,7 @@
   padding: var(--ac-space-16);
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-md);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-flow li::before {
   counter-increment: flow;
@@ -6408,7 +6408,7 @@
   gap: 8px;
   padding: 12px 14px 10px;
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   box-shadow: var(--ac-shadow-down-lg);
 }
 .hs-strip__item {
@@ -6776,7 +6776,7 @@ ol.dx-flow {
   gap: var(--ac-space-16);
   padding: var(--ac-space-24) var(--ac-space-24) var(--ac-space-24);
   border-radius: var(--ac-radius-lg);
-  background: var(--ac-color-surface-container-low);
+  background: var(--ac-color-surface-bright);
   box-shadow: inset 0 0 0 1px var(--ac-color-outline-2);
 }
 .dx-cscreen__row,
@@ -6826,7 +6826,7 @@ ol.dx-flow {
   padding: 10px var(--ac-space-12);
   border: 1.5px solid var(--ac-color-outline-3);
   border-radius: var(--ac-radius-sm);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-on-surface-variant);
   font-size: var(--ac-text-label-lg-size);
 }
@@ -6868,7 +6868,7 @@ ol.dx-flow {
   height: 20px;
   border-radius: 50%;
   background: var(--ac-color-on-surface);
-  color: var(--ac-color-surface-container-lowest);
+  color: var(--ac-color-surface-container);
   font-style: normal;
   font-size: 11px;
   font-weight: 600;
@@ -7016,7 +7016,7 @@ ol.dx-flow {
 }
 .dx-rs__scene {
   border-radius: var(--ac-radius-2xl);
-  background: var(--ac-color-surface-container);
+  background: var(--ac-color-surface);
   padding: var(--ac-space-24);
 }
 .dx-rs__brand {
@@ -7077,7 +7077,7 @@ ol.dx-flow {
   gap: var(--ac-space-8);
   padding: var(--ac-space-16);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-rs__card h4,
 .dx-rs__card p {
@@ -7248,7 +7248,7 @@ ol.dx-flow {
   gap: var(--ac-space-16);
   padding: var(--ac-space-32) var(--ac-space-40) var(--ac-space-32) var(--ac-space-40);
   border-radius: var(--ac-radius-xl);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   box-shadow: var(--ac-shadow-down-sm);
 }
 .dx-cscreen__r {
@@ -7286,7 +7286,7 @@ ol.dx-flow {
   height: 20px;
   border-radius: 50%;
   background: var(--ac-color-on-surface);
-  color: var(--ac-color-surface-container-lowest);
+  color: var(--ac-color-surface-container);
   font-family: var(--mono);
   font-size: 11px;
   font-style: normal;
@@ -7354,7 +7354,7 @@ ol.dx-flow {
   outline-offset: 3px;
 }
 .dx-ciu__list li:hover {
-  background: var(--ac-color-surface-container);
+  background: var(--ac-color-surface);
 }
 .dx-ciu:has(li[data-n='1']:hover) .dx-cscreen [data-n='1'] {
   outline-color: var(--ac-color-primary);
@@ -7755,7 +7755,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   padding: var(--ac-space-20);
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-md);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-tg__line {
   display: grid;
@@ -7877,7 +7877,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   gap: var(--ac-space-12);
   padding: var(--ac-space-24);
   border-radius: var(--ac-radius-md);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   box-shadow: 0 1px 2px rgb(0 0 0 / 8%);
 }
 .dx-ts__dialog {
@@ -8029,7 +8029,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
 }
 .dx-sp__box,
 .dx-sp__card {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-radius: var(--ac-radius-md);
   box-shadow: 0 1px 2px rgb(0 0 0 / 8%);
 }
@@ -8100,7 +8100,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   height: 24px;
   border: 1px solid var(--ac-color-neutral-400);
   border-radius: 4px;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-sp__sp {
   background: transparent;
@@ -8140,7 +8140,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   color: var(--ac-color-neutral-700);
 }
 .dx-rd__surface {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   box-shadow: 0 1px 2px rgb(0 0 0 / 8%);
 }
 .dx-rd__surface--tint {
@@ -8224,7 +8224,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   display: grid;
   place-items: center;
   aspect-ratio: 1;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-radius: var(--ac-radius-xs);
   font-style: normal;
   font-size: var(--ac-text-label-sm-size);
@@ -8239,7 +8239,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
 }
 .dx-el__card {
   padding: var(--ac-space-12) var(--ac-space-16);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-radius: var(--ac-radius-xs);
 }
 .dx-el__pair {
@@ -8281,7 +8281,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   grid-template-columns: repeat(3, 1fr);
   gap: var(--ac-space-12);
   padding: var(--ac-space-16);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-radius: var(--ac-radius-xs);
 }
 .dx-el__sep .dx-el__card {
@@ -8294,14 +8294,14 @@ nav.dx-toc .dx-toc__top:focus-visible {
 }
 .dx-el__white {
   padding: var(--ac-space-24);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-el__screen {
   position: relative;
   height: 180px;
   overflow: hidden;
   border-radius: var(--ac-radius-sm);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-el__screen--short {
   height: 140px;
@@ -8329,7 +8329,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   bottom: 0;
   width: 52%;
   padding: var(--ac-space-16);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-el__bar {
   position: absolute;
@@ -8340,7 +8340,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   justify-content: flex-end;
   gap: var(--ac-space-8);
   padding: var(--ac-space-12) var(--ac-space-16);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 @media (max-width: 720px) {
   .dx-el__pair,
@@ -8533,7 +8533,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   width: 260px;
   padding: var(--ac-space-16);
   border-radius: var(--ac-radius-md);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-prn__card .dx-prn__row {
   margin-top: var(--ac-space-8);
@@ -8631,7 +8631,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   padding: 0 var(--ac-space-12);
   border: 1px solid var(--ac-color-neutral-300);
   border-radius: var(--ac-radius-xs);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   font: inherit;
 }
 .dx-article .dx-acc__who {
@@ -8685,7 +8685,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
 .dx-lay__tag {
   position: absolute;
   font-size: var(--ac-text-label-sm-size);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-xs);
   padding: 2px var(--ac-space-8);
@@ -8889,7 +8889,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   width: 48px;
   height: 32px;
   border-radius: var(--ac-radius-xs);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .dx-tkp--ty {
   line-height: 1.1;
@@ -8914,7 +8914,7 @@ nav.dx-toc .dx-toc__top:focus-visible {
   margin: 0 auto;
   border: 1px solid var(--dx-line);
   border-radius: var(--ac-radius-md);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   overflow: hidden;
 }
 .dx-sm__row {

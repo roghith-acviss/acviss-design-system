@@ -41,7 +41,7 @@ function Calm() {
 function OneSource() {
   const rows: [string, string][] = [
     ['--ac-color-primary', 'var(--ac-color-primary)'],
-    ['--ac-color-surface-container-lowest', 'var(--ac-color-surface-container-lowest)'],
+    ['--ac-color-surface-container', 'var(--ac-color-surface-container)'],
     ['--ac-space-16', 'var(--ac-color-neutral-300)'],
   ];
   return (

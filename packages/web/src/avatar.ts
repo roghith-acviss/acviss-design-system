@@ -41,7 +41,7 @@ const avatarCss = css`
   }
   .avatar.image {
     border: 0;
-    background: var(--ac-color-surface-container-high);
+    background: var(--ac-color-surface-container-lowest);
   }
   .avatar img {
     width: 100%;
@@ -217,7 +217,7 @@ export class AcAvatarGroup extends LitElement {
         align-items: center;
       }
       ::slotted(*) {
-        border: 2px solid var(--ac-color-surface-container-low);
+        border: 2px solid var(--ac-color-surface-bright);
         border-radius: var(--ac-radius-full);
         box-sizing: content-box;
       }

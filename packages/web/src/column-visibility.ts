@@ -91,7 +91,7 @@ export class AcColumnVisibility extends LitElement {
         top: calc(100% + var(--ac-space-4));
         inset-inline-end: 0;
         width: 224px;
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border: var(--ac-border-width-default) solid var(--ac-color-outline-2);
         border-radius: var(--ac-radius-xs);
         box-shadow: var(--ac-shadow-down-md);

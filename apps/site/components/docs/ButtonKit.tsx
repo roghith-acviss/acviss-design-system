@@ -17,7 +17,7 @@ export function stateStyle(variant: Variant, state: State): CSSProperties | unde
     s.boxShadow = state === 'hover' ? 'var(--ac-shadow-down-md)' : 'none';
     if (variant === 'tonal') s.color = 'var(--ac-color-on-primary-container)';
     if (variant === 'text') {
-      s.background = 'var(--ac-color-surface-container-lowest)';
+      s.background = 'var(--ac-color-surface-container)';
       s.borderColor = 'var(--ac-color-primary)';
     }
     return s;
@@ -186,9 +186,9 @@ function tokens(sel: Sel) {
       : v === 'tonal'
         ? 'color-primary-container'
         : v === 'outline'
-          ? 'color-surface-container-lowest'
+          ? 'color-surface-container'
           : hovered
-            ? 'color-surface-container-lowest'
+            ? 'color-surface-container'
             : null;
   const text =
     v === 'filled'

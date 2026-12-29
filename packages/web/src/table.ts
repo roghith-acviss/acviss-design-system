@@ -80,7 +80,7 @@ export class AcTable extends LitElement {
         box-sizing: border-box;
         width: 100%;
         overflow: hidden;
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border: var(--ac-border-width-default) solid var(--ac-color-outline-2);
         border-radius: var(--ac-radius-lg);
         font-family: var(--ac-font-family);
@@ -106,7 +106,7 @@ export class AcTable extends LitElement {
         z-index: 1;
         height: 40px;
         padding: 0 var(--ac-space-6);
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         box-shadow: inset 0 -1px 0 var(--ac-color-outline-2);
         text-align: start;
         font-size: var(--ac-text-body-lg-size);

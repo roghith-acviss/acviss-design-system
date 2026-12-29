@@ -131,7 +131,7 @@
 
 /* The action button: white, thin outline, text in the status colour (as in the Figma file). */
 .end > :not(.close) {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-color: var(--ac-color-outline-2);
   color: var(--toast-accent);
 }

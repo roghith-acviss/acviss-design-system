@@ -32,7 +32,7 @@ const SEEDS: Seed[] = [
     id: 'neutral',
     label: 'Neutral',
     hint: 'Page and card backgrounds, text and borders',
-    def: '#6b6b6b',
+    def: '#757575',
   },
   {
     id: 'success',
@@ -231,7 +231,7 @@ function Roles({ style }: { style: CSSProperties }) {
           <div
             className="cpl__chip cpl__chip--surf"
             style={{
-              background: 'var(--ac-color-surface-container-lowest)',
+              background: 'var(--ac-color-surface-container)',
               color: 'var(--ac-color-on-surface)',
             }}
           >
@@ -241,7 +241,7 @@ function Roles({ style }: { style: CSSProperties }) {
           <div
             className="cpl__chip cpl__chip--surf"
             style={{
-              background: 'var(--ac-color-surface-container-lowest)',
+              background: 'var(--ac-color-surface-container)',
               color: 'var(--ac-color-on-surface-variant)',
             }}
           >

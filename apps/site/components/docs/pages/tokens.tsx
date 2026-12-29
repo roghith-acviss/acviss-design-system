@@ -153,7 +153,7 @@ export function Tokens() {
         code={`@import '@acviss/tokens/tokens.css';
 
 .card {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-radius: var(--ac-radius-md);
   box-shadow: var(--ac-shadow-down-sm);
   padding: var(--ac-space-16);

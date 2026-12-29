@@ -17,7 +17,7 @@
   top: calc(100% + var(--ac-space-4));
   inset-inline-start: 0;
   box-sizing: border-box;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: var(--ac-border-width-default) solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xs);
   box-shadow: var(--ac-shadow-down-lg);
@@ -195,7 +195,7 @@
   height: 18px;
   border: 2px solid var(--ac-color-on-surface-variant);
   border-radius: var(--ac-radius-2xs);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-on-primary);
 }
 .tickOn {

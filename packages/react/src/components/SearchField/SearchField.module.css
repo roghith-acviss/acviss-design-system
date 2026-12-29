@@ -13,7 +13,7 @@
   align-items: center;
   box-sizing: border-box;
   width: 100%;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
   border-radius: var(--ac-radius-xs);
   overflow: hidden;

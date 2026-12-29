@@ -67,7 +67,7 @@
   border-bottom-color: var(--ac-color-primary);
 }
 .underline .tab:hover:not(:disabled):not([data-state='active']) {
-  background: var(--ac-color-surface-container-high);
+  background: var(--ac-color-surface-container-lowest);
 }
 .underline .tab:active:not(:disabled):not([data-state='active']) {
   background: var(--ac-color-control-track);
@@ -93,7 +93,7 @@
 
 /* Filled */
 .filled .tab {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }
 .filled .tab[data-state='active'] {
   background: var(--ac-color-primary);

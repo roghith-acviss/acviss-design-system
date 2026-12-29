@@ -71,7 +71,7 @@ export class AcNumberStepper extends LitElement {
         height: var(--ac-size-control-lg);
         border: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
         border-radius: var(--ac-radius-xs);
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         overflow: hidden;
         transition: box-shadow 120ms ease;
       }
@@ -87,7 +87,7 @@ export class AcNumberStepper extends LitElement {
         padding: 0;
         margin: 0;
         border: 0;
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         color: var(--ac-color-primary);
         cursor: pointer;
       }

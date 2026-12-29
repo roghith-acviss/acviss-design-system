@@ -178,7 +178,7 @@ export class AcAlert extends LitElement {
       }
       .filled.neutral {
         background: var(--ac-color-on-surface);
-        color: var(--ac-color-surface-container-lowest);
+        color: var(--ac-color-surface-container);
       }
       .filled.success {
         background: var(--ac-color-success);

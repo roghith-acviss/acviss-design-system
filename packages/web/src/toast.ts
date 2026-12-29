@@ -143,7 +143,7 @@ export class AcToast extends LitElement {
         color: var(--ac-color-info);
       }
       ::slotted([slot='action']) {
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border-color: var(--ac-color-outline-2);
         color: var(--toast-accent);
       }

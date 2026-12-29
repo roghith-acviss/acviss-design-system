@@ -6,7 +6,7 @@
   color: var(--ac-color-on-primary-container);
 }
 [data-pin='hover'] [class*='Button-module__text__']:not(:disabled) {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-color: var(--ac-color-primary);
 }
 [data-pin='pressed'] [class*='Button-module__root__']:not(:disabled) {
@@ -16,7 +16,7 @@
   color: var(--ac-color-on-primary-container);
 }
 [data-pin='pressed'] [class*='Button-module__text__']:not(:disabled) {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-color: var(--ac-color-primary);
 }
 [data-pin='focus'] [class*='Button-module__root__'] {

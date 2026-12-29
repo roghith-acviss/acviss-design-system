@@ -64,19 +64,19 @@ The brand colour is `primary`. There is no secondary or tertiary colour. Status 
 | `--ac-color-primary`                   | `#007afe`              | Main buttons, links, selected items and focus          |
 | `--ac-color-on-primary`                | `#ffffff`              | Text and icons on a primary fill                       |
 | `--ac-color-primary-container`         | `#e6f2ff`              | Soft fills such as chips, tonal buttons and highlights |
-| `--ac-color-on-primary-container`      | `#0058b7`              | Text and icons on a primary container                  |
+| `--ac-color-on-primary-container`      | `#0057b4`              | Text and icons on a primary container                  |
 | `--ac-color-success`                   | `#65b54e`              | Confirmed steps, success messages and positive badges  |
-| `--ac-color-on-success`                | `#121212`              | Text and icons on a success fill                       |
+| `--ac-color-on-success`                | `#ffffff`              | Text and icons on a success fill                       |
 | `--ac-color-success-container`         | `#f0f8ed`              | Soft fill for success messages                         |
-| `--ac-color-on-success-container`      | `#498238`              | Text and icons on a success container                  |
+| `--ac-color-on-success-container`      | `#488137`              | Text and icons on a success container                  |
 | `--ac-color-warning`                   | `#ff9900`              | Cautions and things that need a second look            |
-| `--ac-color-on-warning`                | `#121212`              | Text and icons on a warning fill                       |
+| `--ac-color-on-warning`                | `#ffffff`              | Text and icons on a warning fill                       |
 | `--ac-color-warning-container`         | `#fff5e6`              | Soft fill for warning messages                         |
-| `--ac-color-on-warning-container`      | `#8c5400`              | Text and icons on a warning container                  |
+| `--ac-color-on-warning-container`      | `#b56d00`              | Text and icons on a warning container                  |
 | `--ac-color-error`                     | `#f84742`              | Failed fields, error messages and delete actions       |
 | `--ac-color-on-error`                  | `#ffffff`              | Text and icons on a error fill                         |
 | `--ac-color-error-container`           | `#feedec`              | Soft fill for error messages                           |
-| `--ac-color-on-error-container`        | `#b33330`              | Text and icons on a error container                    |
+| `--ac-color-on-error-container`        | `#b0322f`              | Text and icons on a error container                    |
 | `--ac-color-info`                      | `#2563eb`              | Helpful notes, tips and neutral information            |
 | `--ac-color-on-info`                   | `#ffffff`              | Text and icons on a info fill                          |
 | `--ac-color-info-container`            | `#e9effd`              | Soft fill for info messages                            |
@@ -84,13 +84,13 @@ The brand colour is `primary`. There is no secondary or tertiary colour. Status 
 | `--ac-color-background`                | `#f9fafc`              | The page behind everything                             |
 | `--ac-color-surface`                   | `#f5f5f5`              | Large, quiet areas such as sidebars                    |
 | `--ac-color-surface-bright`            | `#fafafa`              | Areas that should feel slightly lifted                 |
-| `--ac-color-surface-container-lowest`  | `#ffffff`              | Cards, fields and popovers                             |
-| `--ac-color-surface-container-low`     | `#fafafa`              | Sections inside a page                                 |
-| `--ac-color-surface-container`         | `#f5f5f5`              | Default container fill                                 |
-| `--ac-color-surface-container-high`    | `#eeeeee`              | Hovered or raised containers                           |
-| `--ac-color-surface-container-highest` | `#e0e0e0`              | The strongest container fill                           |
+| `--ac-color-surface-container-lowest`  | `#eeeeee`              | Cards, fields and popovers                             |
+| `--ac-color-surface-container-low`     | `#e0e0e0`              | Sections inside a page                                 |
+| `--ac-color-surface-container`         | `#ffffff`              | Default container fill                                 |
+| `--ac-color-surface-container-high`    | `#bdbdbd`              | Hovered or raised containers                           |
+| `--ac-color-surface-container-highest` | `#9e9e9e`              | The strongest container fill                           |
 | `--ac-color-on-surface`                | `#121212`              | Headings and body text                                 |
-| `--ac-color-on-surface-variant`        | `#6b6b6b`              | Helper text, captions and icons                        |
+| `--ac-color-on-surface-variant`        | `#757575`              | Helper text, captions and icons                        |
 | `--ac-color-white`                     | `#ffffff`              | Fixed white. It does not change with roles             |
 | `--ac-color-outline-1`                 | `rgb(18 18 18 / 0.1)`  | The softest divider                                    |
 | `--ac-color-outline-2`                 | `rgb(18 18 18 / 0.12)` | A line between outline-1 and outline-3                 |
@@ -264,13 +264,13 @@ Contrast of the main pairs, calculated from the token values when this file is b
 
 | Use                  | Text                   | Background                 | Ratio     | AA    |
 | -------------------- | ---------------------- | -------------------------- | --------- | ----- |
-| Body text            | `on-surface`           | `surface-container-lowest` | 18.73 : 1 | Pass  |
-| Supporting text      | `on-surface-variant`   | `surface-container-lowest` | 5.33 : 1  | Pass  |
+| Body text            | `on-surface`           | `surface-container-lowest` | 16.15 : 1 | Pass  |
+| Supporting text      | `on-surface-variant`   | `surface-container-lowest` | 3.97 : 1  | Check |
 | Primary button label | `on-primary`           | `primary`                  | 4.03 : 1  | Check |
-| Primary text on tint | `on-primary-container` | `primary-container`        | 6.01 : 1  | Pass  |
+| Primary text on tint | `on-primary-container` | `primary-container`        | 6.12 : 1  | Pass  |
 | Error button label   | `on-error`             | `error`                    | 3.52 : 1  | Check |
-| Error text on tint   | `on-error-container`   | `error-container`          | 5.40 : 1  | Pass  |
-| Field border         | `outline-strong`       | `surface-container-lowest` | 3.36 : 1  | Pass  |
+| Error text on tint   | `on-error-container`   | `error-container`          | 5.55 : 1  | Pass  |
+| Field border         | `outline-strong`       | `surface-container-lowest` | 2.90 : 1  | Check |
 
 ## Content and writing
 

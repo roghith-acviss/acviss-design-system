@@ -36,7 +36,7 @@ export function About() {
     <PageFrame
       group="Get started"
       title="About Acviss"
-      desc="What the system is, who makes it, and how it is licensed."
+      desc="What the system is and who makes it."
       scene="about"
     >
       <p>
@@ -312,7 +312,7 @@ export function WhatsNew() {
             notes: [
               'Country select, Phone input, Column visibility and Table image.',
               'File upload matches the Figma design.',
-              'Badge text passes WCAG AA contrast. All packages ship the licence agreement.',
+              'Badge text passes WCAG AA contrast.',
             ],
           },
           {

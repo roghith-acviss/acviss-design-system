@@ -6,5 +6,6 @@ export const SITE_URL = 'https://roghith-acviss.github.io/acviss-design-system';
 export const GITHUB = 'https://github.com/roghith-acviss/acviss-design-system';
 /** Designer's portfolio. The footer shows the name without a link when this is empty. */
 export const PORTFOLIO = '';
-/** Paste the Acviss Figma Community link between the quotes to switch the Figma buttons on. */
-export const FIGMA_COMMUNITY_URL = '';
+/** The Acviss Figma file. The Figma buttons are switched off when this is empty. */
+export const FIGMA_COMMUNITY_URL =
+  'https://www.figma.com/design/pL5KMkRrdbh4T5za8OMA3n/Acviss-Design-System?node-id=98-1588';

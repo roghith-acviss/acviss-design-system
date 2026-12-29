@@ -178,13 +178,13 @@ function UploadArt() {
       </g>
       <g transform="rotate(24 40.2 32.2)">
         <rect x="27.7" y="16.7" width="25" height="31" rx="3" fill="#C6AAF6" />
-        <path d="M46 16.7 L52.7 23.4 H49 a3 3 0 0 1 -3 -3 Z" fill="#b2d7ff" />
+        <path d="M46 16.7 L52.7 23.4 H49 a3 3 0 0 1 -3 -3 Z" fill="#b0d6ff" />
       </g>
       <path
         d="M20.5 14.5 H38.5 L46.5 22.5 V47.5 a3 3 0 0 1 -3 3 H20.5 a3 3 0 0 1 -3 -3 V17.5 a3 3 0 0 1 3 -3 Z"
         fill="#007afe"
       />
-      <path d="M38.5 14.5 L46.5 22.5 H41.5 a3 3 0 0 1 -3 -3 Z" fill="#b2d7ff" />
+      <path d="M38.5 14.5 L46.5 22.5 H41.5 a3 3 0 0 1 -3 -3 Z" fill="#b0d6ff" />
       <rect x="20.5" y="17.5" width="13" height="1.5" rx="0.75" fill="#fff" />
       <rect x="20.5" y="20.5" width="7" height="1.5" rx="0.75" fill="#fff" />
       <circle cx="32" cy="38" r="7" fill="#fff" />

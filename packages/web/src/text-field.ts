@@ -95,7 +95,7 @@ export class AcTextField extends LitElement {
         width: 100%;
         min-height: 48px;
         padding: var(--ac-space-8) var(--ac-space-10) var(--ac-space-8) var(--ac-space-14);
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
         border-radius: var(--ac-radius-xs);
         transition:

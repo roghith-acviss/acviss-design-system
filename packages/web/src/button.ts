@@ -135,7 +135,7 @@ export class AcButton extends LitElement {
         color: var(--ac-color-primary);
       }
       .outline {
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         color: var(--ac-color-primary);
         border-color: var(--ac-color-primary);
       }
@@ -150,7 +150,7 @@ export class AcButton extends LitElement {
         color: var(--ac-color-on-primary-container);
       }
       .text:hover:not(:disabled) {
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border-color: var(--ac-color-primary);
       }
       .root:active:not(:disabled) {
@@ -160,7 +160,7 @@ export class AcButton extends LitElement {
         color: var(--ac-color-on-primary-container);
       }
       .text:active:not(:disabled) {
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border-color: var(--ac-color-primary);
       }
       .root:focus-visible {
@@ -186,7 +186,7 @@ export class AcButton extends LitElement {
         font-weight: var(--ac-font-weight-medium);
       }
       .filled .count {
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         color: var(--ac-color-primary);
       }
       .sm .count {

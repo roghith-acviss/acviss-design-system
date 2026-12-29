@@ -65,7 +65,7 @@ export class AcDrawer extends LitElement {
         flex-direction: column;
         max-width: 100vw;
         width: 600px;
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border-inline-start: var(--ac-border-width-default) solid var(--ac-color-outline-3);
         box-shadow: var(--ac-shadow-down-2xl);
         animation: slideIn 200ms ease;

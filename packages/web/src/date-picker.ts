@@ -112,7 +112,7 @@ export class AcDatePicker extends LitElement {
       .root {
         display: inline-flex;
         width: fit-content;
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         outline: var(--ac-border-width-default) solid var(--ac-color-outline-2);
         outline-offset: -1px;
         border-radius: var(--ac-radius-xs);

@@ -29,7 +29,7 @@ export const DOC_GROUPS: DocGroup[] = [
       {
         slug: 'get-started/about',
         title: 'About',
-        desc: 'What Acviss is, who makes it, and how it is licensed.',
+        desc: 'What Acviss is and who makes it.',
       },
     ],
   },

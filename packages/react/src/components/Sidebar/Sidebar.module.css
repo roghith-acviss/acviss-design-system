@@ -112,7 +112,7 @@
   box-shadow: 0 0 0 3px var(--ac-color-focus-ring);
 }
 .item[aria-current='page'] {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-primary);
   font-weight: var(--ac-font-weight-medium);
 }
@@ -148,5 +148,5 @@
   background: transparent;
 }
 .subItem[aria-current='page'] {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
 }

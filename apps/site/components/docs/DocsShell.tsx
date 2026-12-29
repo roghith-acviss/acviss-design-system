@@ -159,7 +159,6 @@ export default function DocsShell({ children }: { children: React.ReactNode }) {
             alt="Acviss, Building Trust"
             style={{ height: 36, width: 'auto' }}
           />
-          <span>Docs</span>
         </a>
         <div className="dx-top__right">
           <button

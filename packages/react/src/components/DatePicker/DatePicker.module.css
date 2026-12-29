@@ -2,7 +2,7 @@
   display: inline-flex;
   width: fit-content;
   box-sizing: border-box;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   /* Drawn inside the box, as in Figma, so the picker is exactly 336px tall with its footer. */
   outline: var(--ac-border-width-default) solid var(--ac-color-outline-2);
   outline-offset: -1px;

@@ -9,7 +9,7 @@
   box-sizing: border-box;
   height: 48px;
   overflow: hidden;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: var(--ac-border-width-default) solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xs);
   transition:
@@ -99,7 +99,7 @@
   top: calc(100% + var(--ac-space-4));
   inset-inline-start: 0;
   min-width: 160px;
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: var(--ac-border-width-default) solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xs);
   box-shadow: var(--ac-shadow-down-md);

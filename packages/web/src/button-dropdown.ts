@@ -76,7 +76,7 @@ export class AcButtonDropdown extends LitElement {
         margin: 0;
         padding: 0;
         list-style: none;
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border-radius: var(--ac-radius-xs);
         box-shadow: var(--ac-shadow-down-lg);
       }

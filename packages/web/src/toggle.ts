@@ -85,7 +85,7 @@ export class AcToggle extends LitElement {
       .knob {
         position: absolute;
         border-radius: var(--ac-radius-full);
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         pointer-events: none;
         transition: transform 120ms ease;
       }

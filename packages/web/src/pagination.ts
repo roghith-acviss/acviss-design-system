@@ -89,7 +89,7 @@ export class AcPagination extends LitElement {
         height: var(--ac-size-control-sm);
         border: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
         border-radius: var(--ac-radius-xs);
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         font: inherit;
         font-size: var(--ac-text-body-md-size);
         line-height: var(--ac-text-body-md-line-height);

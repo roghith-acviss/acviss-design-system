@@ -41,7 +41,7 @@ export const fieldStyles = css`
     box-sizing: border-box;
     padding: calc(var(--ac-space-12) - var(--ac-border-width-default))
       calc(var(--ac-space-10) - var(--ac-border-width-default));
-    background: var(--ac-color-surface-container-lowest);
+    background: var(--ac-color-surface-container);
     border: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
     border-radius: var(--ac-radius-xs);
     transition:

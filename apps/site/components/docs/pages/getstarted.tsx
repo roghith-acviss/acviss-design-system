@@ -88,7 +88,7 @@ export function Design() {
       </p>
       {FIGMA_COMMUNITY_URL && (
         <Note>
-          The library is free on Figma Community.{' '}
+          The library is one Figma file.{' '}
           <a href={FIGMA_COMMUNITY_URL} target="_blank" rel="noreferrer">
             Open Acviss Design System in Figma
             <span className="sl__sr"> (opens in a new tab)</span>
@@ -342,7 +342,7 @@ export class AcSwitchAccessor implements ControlValueAccessor {
       <CodeBlock
         lang="css"
         code={`.card {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-on-surface);
   padding: var(--ac-space-16);
   border-radius: var(--ac-radius-md);

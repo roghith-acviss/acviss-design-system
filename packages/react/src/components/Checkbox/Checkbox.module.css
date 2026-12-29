@@ -82,7 +82,7 @@
   height: 18px;
   border-radius: var(--ac-radius-2xs);
   border: var(--ac-border-width-default) solid var(--ac-color-on-surface-variant);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-on-primary);
   pointer-events: none;
 }
@@ -97,7 +97,7 @@
   display: inline-flex;
 }
 .native:indeterminate ~ .box {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-color: var(--ac-color-primary);
 }
 .native:indeterminate ~ .box .dash {

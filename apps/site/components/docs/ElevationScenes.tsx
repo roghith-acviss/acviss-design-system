@@ -240,7 +240,7 @@ export function SeparateScene() {
       name="Three ways to separate a surface"
       notes={[
         { token: 'color-outline-2', use: 'A border' },
-        { token: 'surface-container-high', use: 'A different surface colour' },
+        { token: 'surface-container-lowest', use: 'A different surface colour' },
         { token: 'shadow-down-sm', use: 'A shadow' },
       ]}
     >
@@ -249,7 +249,7 @@ export function SeparateScene() {
           <span style={bar}>Border</span>
           <span style={tx('body-sm')}>A thin line.</span>
         </Card>
-        <Card style={{ background: 'var(--ac-color-surface-container-high)' }}>
+        <Card style={{ background: 'var(--ac-color-surface-container-lowest)' }}>
           <span style={bar}>Colour</span>
           <span style={tx('body-sm')}>A darker tone.</span>
         </Card>

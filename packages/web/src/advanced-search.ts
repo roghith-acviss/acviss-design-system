@@ -51,7 +51,7 @@ export class AcAdvancedSearch extends AcMenuBase {
         align-items: center;
         height: 48px;
         overflow: hidden;
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
         border-radius: var(--ac-radius-xs);
         transition:

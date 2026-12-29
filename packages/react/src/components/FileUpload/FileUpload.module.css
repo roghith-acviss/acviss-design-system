@@ -46,7 +46,7 @@
   width: 64px;
   height: 64px;
   border-radius: var(--ac-radius-full);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: 0.5px solid var(--ac-color-outline-1);
   overflow: hidden;
 }
@@ -90,7 +90,7 @@
   align-items: center;
   gap: var(--ac-space-12);
   padding: calc(var(--ac-space-12) - var(--ac-border-width-default));
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border: var(--ac-border-width-default) solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xs);
 }
@@ -141,7 +141,7 @@
   height: 8px;
   margin-inline-end: var(--ac-space-20, 20px);
   border-radius: var(--ac-radius-full);
-  background: var(--ac-color-surface-container-high);
+  background: var(--ac-color-surface-container-lowest);
   overflow: hidden;
 }
 .bar {
@@ -179,7 +179,7 @@
   padding: calc(var(--ac-space-6) - var(--ac-border-width-default));
   border: var(--ac-border-width-default) solid var(--ac-color-outline-2);
   border-radius: var(--ac-radius-xs);
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   color: var(--ac-color-primary);
   font-family: inherit;
   font-size: var(--ac-text-body-md-size);

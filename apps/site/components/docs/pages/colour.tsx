@@ -60,7 +60,7 @@ const USE_GROUPS: { title: string; items: { n: number; role: string; use: string
     title: 'Surfaces',
     items: [
       { n: 1, role: 'background', use: 'The page behind everything' },
-      { n: 2, role: 'surface-container-lowest', use: 'Cards and fields that sit on the page' },
+      { n: 2, role: 'surface-container', use: 'Cards and fields that sit on the page' },
     ],
   },
   {
@@ -183,10 +183,10 @@ function pairRows() {
       [f, `on-${f}`],
       [`${f}-container`, `on-${f}-container`],
     ]),
-    ['surface-container-lowest', 'on-surface'],
-    ['surface-container-lowest', 'on-surface-variant'],
     ['surface-container', 'on-surface'],
-    ['surface-container-highest', 'on-surface'],
+    ['surface-container', 'on-surface-variant'],
+    ['surface', 'on-surface'],
+    ['surface-container-low', 'on-surface'],
   ];
   return pairs.map(([bg, fg]) => ({ bg, fg, ratio: contrast(hex(bg), hex(fg)) }));
 }
@@ -216,7 +216,7 @@ type TileProps = { fill?: string; on?: string; text?: string; line?: string; pla
 
 /** The same tile for every role: a swatch on top, the role name and its value underneath. */
 function Tile({ fill, on, text, line, plain }: TileProps) {
-  const lowest = v('surface-container-lowest');
+  const lowest = v('surface-container');
   const names = [fill ?? text ?? line ?? plain, on].filter(Boolean) as string[];
   let sw: React.ReactNode;
   let style: CSSProperties = { background: lowest };
@@ -472,11 +472,11 @@ export function Colour() {
         notes={[
           { name: 'background', use: 'The page behind everything' },
           { name: 'surface', use: 'Large, quiet areas such as sidebars' },
-          { name: 'surface-bright', use: 'Areas that should feel slightly lifted' },
-          { name: 'surface-container-lowest', use: 'Cards, fields and popovers' },
-          { name: 'surface-container-low', use: 'Sections inside a page' },
-          { name: 'surface-container', use: 'Default container fill' },
-          { name: 'surface-container-high', use: 'Hovered or raised containers' },
+          { name: 'surface-bright', use: 'Sections inside a page' },
+          { name: 'surface-container-lowest', use: 'Hovered or raised containers' },
+          { name: 'surface-container-low', use: 'Stronger fills, such as tracks' },
+          { name: 'surface-container', use: 'Cards, fields and popovers' },
+          { name: 'surface-container-high', use: 'A stronger container fill' },
           { name: 'surface-container-highest', use: 'The strongest container fill' },
         ]}
       />

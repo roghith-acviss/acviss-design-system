@@ -9,7 +9,7 @@ The design tokens of the Acviss Design System: colour, typography, spacing, corn
 @import '@acviss/tokens/utilities.css';
 
 .card {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-radius: var(--ac-radius-md);
   box-shadow: var(--ac-shadow-down-sm);
   padding: var(--ac-space-16);

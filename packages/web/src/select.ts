@@ -148,7 +148,7 @@ export class AcSelect extends LitElement {
         list-style: none;
         max-height: 288px;
         overflow: auto;
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border-radius: var(--ac-radius-xs);
         box-shadow: var(--ac-shadow-down-lg);
       }

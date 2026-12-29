@@ -42,8 +42,8 @@ function ratio(a: string, b: string) {
 }
 
 const PAIRS: [string, string, string][] = [
-  ['Body text', 'on-surface', 'surface-container-lowest'],
-  ['Supporting text', 'on-surface-variant', 'surface-container-lowest'],
+  ['Body text', 'on-surface', 'surface-container'],
+  ['Supporting text', 'on-surface-variant', 'surface-container'],
   ['Primary button label', 'on-primary', 'primary'],
   ['Primary text on tint', 'on-primary-container', 'primary-container'],
   ['Error button label', 'on-error', 'error'],
@@ -862,7 +862,7 @@ export function LayoutGrid() {
               gridTemplateColumns: `repeat(${r.cols}, 1fr)`,
               gap: r.gutter,
               padding: 8,
-              background: 'var(--ac-color-surface-container-low)',
+              background: 'var(--ac-color-surface-bright)',
               border: '1px solid var(--dx-line)',
             }}
           >

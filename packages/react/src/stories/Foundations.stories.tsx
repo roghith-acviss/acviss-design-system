@@ -51,7 +51,7 @@ export const FocusRing: StoryObj = {
         padding: '10px 16px',
         borderRadius: 'var(--ac-radius-md)',
         border: '1px solid var(--ac-color-outline-4)',
-        background: 'var(--ac-color-surface-container-lowest)',
+        background: 'var(--ac-color-surface-container)',
       }}
     >
       Press Tab to focus me

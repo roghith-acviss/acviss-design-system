@@ -151,7 +151,7 @@ export const BackgroundOverlay: S = {
         position: 'relative',
         width: 360,
         height: 200,
-        background: 'var(--ac-color-surface-container-lowest)',
+        background: 'var(--ac-color-surface-container)',
         padding: 16,
       }}
     >

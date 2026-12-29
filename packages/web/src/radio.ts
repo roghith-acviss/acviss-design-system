@@ -118,7 +118,7 @@ export class AcRadio extends LitElement {
         height: 20px;
         border-radius: var(--ac-radius-full);
         border: 2px solid var(--ac-color-on-surface-variant);
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         pointer-events: none;
       }
       .circle::after {

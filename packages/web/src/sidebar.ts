@@ -217,7 +217,7 @@ const itemStyles = css`
     box-shadow: 0 0 0 3px var(--ac-color-focus-ring);
   }
   .item[aria-current='page'] {
-    background: var(--ac-color-surface-container-lowest);
+    background: var(--ac-color-surface-container);
     color: var(--ac-color-primary);
     font-weight: var(--ac-font-weight-medium);
   }
@@ -379,7 +379,7 @@ export class AcSidebarSubItem extends LitElement {
         padding: 0 var(--ac-space-8) 0 var(--ac-space-14);
       }
       .item[aria-current='page'] {
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
       }
     `,
   ];

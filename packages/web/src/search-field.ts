@@ -55,7 +55,7 @@ export class AcSearchField extends LitElement {
         width: 100%;
         height: 48px;
         padding: 0 calc(var(--ac-space-12) - var(--ac-border-width-default));
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
         border-radius: var(--ac-radius-xs);
         font-family: var(--ac-font-family);

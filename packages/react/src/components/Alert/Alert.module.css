@@ -150,7 +150,7 @@
 }
 .filled.neutral {
   background: var(--ac-color-on-surface);
-  color: var(--ac-color-surface-container-lowest);
+  color: var(--ac-color-surface-container);
 }
 .filled.success {
   background: var(--ac-color-success);
@@ -172,7 +172,7 @@
 /* Colours for the action buttons, one set per status (as in the Figma file). */
 .neutral {
   --alert-solid: var(--ac-color-on-surface);
-  --alert-on-solid: var(--ac-color-surface-container-lowest);
+  --alert-on-solid: var(--ac-color-surface-container);
   --alert-soft: var(--ac-color-surface);
   --alert-on-soft: var(--ac-color-on-surface);
 }
@@ -209,7 +209,7 @@
   color: var(--alert-on-solid);
 }
 .tonal .actions > :not(:first-child) {
-  background: var(--ac-color-surface-container-lowest);
+  background: var(--ac-color-surface-container);
   border-color: var(--ac-color-outline-2);
   color: var(--alert-solid);
 }

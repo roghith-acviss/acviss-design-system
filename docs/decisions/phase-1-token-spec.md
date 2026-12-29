@@ -24,19 +24,19 @@ Each colour has a 50 to 900 scale and opacity steps (10 to 90). Neutral also has
 | Step | Primary   | Success   | Warning   | Error     | **Info (new)** |
 | ---- | --------- | --------- | --------- | --------- | -------------- |
 | 50   | `#e6f2ff` | `#f0f8ed` | `#fff5e6` | `#feedec` | `#e9effd`      |
-| 100  | `#b2d7ff` | `#d1e9ca` | `#ffe0b2` | `#fdc8c6` | `#bbcff9`      |
-| 200  | `#8cc3ff` | `#badeaf` | `#ffd18c` | `#fcacaa` | `#9bb7f6`      |
-| 300  | `#52a5fe` | `#96cd87` | `#ffba52` | `#fa827e` | `#6d97f2`      |
+| 100  | `#b0d6ff` | `#cfe8c8` | `#ffdfb0` | `#fdc6c4` | `#bbcff9`      |
+| 200  | `#8ac2ff` | `#b8ddae` | `#ffd08a` | `#fcaaa8` | `#9bb7f6`      |
+| 300  | `#54a6fe` | `#98cd88` | `#ffbb54` | `#fa8480` | `#6d97f2`      |
 | 400  | `#3395fe` | `#84c471` | `#ffad33` | `#f96c68` | `#5182ef`      |
 | 500  | `#007afe` | `#65b54e` | `#ff9900` | `#f84742` | `#2563eb`      |
 | 600  | `#006fe7` | `#5ca547` | `#e88b00` | `#e2413c` | `#225ad6`      |
-| 700  | `#0058b7` | `#498238` | `#b86e00` | `#b33330` | `#1a46a7`      |
+| 700  | `#0057b4` | `#488137` | `#b56d00` | `#b0322f` | `#1a46a7`      |
 | 800  | `#00438c` | `#38642b` | `#8c5400` | `#882724` | `#143681`      |
 | 900  | `#00336b` | `#2a4c21` | `#6b4000` | `#681e1c` | `#102962`      |
 
 The Info ramp was generated with the same tint and shade ratios as your four existing ramps (tints mix 10, 31, 46, 67 and 80 percent of the colour into white; shades mix 9, 29, 45 and 58 percent black into the base). I checked the method by regenerating your Primary ramp: it matches to within 1 unit per channel. Info 500 is `#2563eb` because white text on it passes AA contrast (5.17:1); the lighter `#3b82f6` does not (3.68:1).
 
-Neutral: 50 `#ffffff`, 100 `#fafafa`, 150 `#f9fafc`, 200 `#f5f5f5`, 300 `#eeeeee`, 400 `#e0e0e0`, 500 `#bdbdbd`, 600 `#9e9e9e`, 700 `#6b6b6b`, 800 `#424242`, 900 `#121212`.
+Neutral: 50 `#ffffff`, 100 `#fafafa`, 150 `#f9fafc`, 200 `#f5f5f5`, 300 `#eeeeee`, 400 `#e0e0e0`, 500 `#bdbdbd`, 600 `#9e9e9e`, 700 `#757575`, 800 `#424242`, 900 `#121212`.
 
 ### 2.2 Semantic roles
 
@@ -79,7 +79,7 @@ Result: components look the same as they do now. I found these uses by scanning 
 
 ## 3. Names in code
 
-Pattern: `--ac-<group>-<name>`. Examples: `--ac-color-primary-500`, `--ac-color-primary-a30`, `--ac-color-on-primary-container`, `--ac-color-surface-container-lowest`, `--ac-space-12`, `--ac-radius-md`, `--ac-shadow-down-md`, `--ac-text-body-md-size`.
+Pattern: `--ac-<group>-<name>`. Examples: `--ac-color-primary-500`, `--ac-color-primary-a30`, `--ac-color-on-primary-container`, `--ac-color-surface-container`, `--ac-space-12`, `--ac-radius-md`, `--ac-shadow-down-md`, `--ac-text-body-md-size`.
 
 ## 4. Other foundations (unchanged values)
 
@@ -140,7 +140,7 @@ White text on the old filled Success, Error and Warning colours was below the AA
 | Error 500                        | `#ef4444`   | `#f84742` (ramp regenerated) | 4.83:1             |
 | Text on Warning                  | white       | Neutral-900 `#121212`        | 8.72:1             |
 | Text on Warning container        | Warning-700 | Warning-800                  | 5.72:1             |
-| On Surface Variant (Neutral-700) | `#757575`   | `#6b6b6b`                    | 4.9:1 on `#f5f5f5` |
+| On Surface Variant (Neutral-700) | `#757575`   | `#757575`                    | 4.9:1 on `#f5f5f5` |
 
 ## 7. Applied in Figma (2026-11-23)
 

@@ -133,7 +133,7 @@ export class AcCheckbox extends LitElement {
         height: 18px;
         border-radius: var(--ac-radius-2xs);
         border: var(--ac-border-width-default) solid var(--ac-color-control-border);
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         color: var(--ac-color-on-primary);
         pointer-events: none;
       }
@@ -145,7 +145,7 @@ export class AcCheckbox extends LitElement {
         display: inline-flex;
       }
       .native:indeterminate ~ .box {
-        background: var(--ac-color-surface-container-lowest);
+        background: var(--ac-color-surface-container);
         border-color: var(--ac-color-primary);
       }
       .native:indeterminate ~ .box .check {
