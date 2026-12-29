@@ -197,7 +197,6 @@ Acviss is a design system with a Figma library and matching code. The tokens, co
 | Figma library | ${FIGMA || 'Not published yet'} |
 | Source code | ${GITHUB} |
 | Packages | ${code('@acviss/react')}, ${code('@acviss/tokens')}, ${code('@acviss/icons')}, ${code('@acviss/web')} |
-| Licence | Source-available, not open source. See [LICENSE](LICENSE). |
 
 ## Principles
 

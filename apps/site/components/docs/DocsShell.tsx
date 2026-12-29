@@ -282,14 +282,6 @@ export default function DocsShell({ children }: { children: React.ReactNode }) {
                 vote={!wide}
                 title={ALL_PAGES.find((p) => p.slug === slug)?.title ?? slug}
               />
-              <div className="dx-end__legal">
-                <span>© 2026 Roghith JM</span>
-                <nav aria-label="Legal">
-                  <a href={asset('/licence/')}>Licence</a>
-                  <a href={asset('/terms/')}>Terms and conditions</a>
-                  <a href={asset('/privacy/')}>Privacy</a>
-                </nav>
-              </div>
             </div>
           </footer>
         </div>

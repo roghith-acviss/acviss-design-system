@@ -60,22 +60,11 @@ export function About() {
       />
       <H2>Who makes it</H2>
       <p>
-        Acviss is designed and built by Roghith JM as an independent project. It is maintained by
-        one person, so updates arrive steadily rather than on a fixed schedule.
-      </p>
-      <H2>Licence</H2>
-      <p>
-        You are free to use and modify Acviss. Read the full terms on the{' '}
-        <Link href="/licence/">licence page</Link>, and the{' '}
-        <Link href="/terms/">terms and conditions</Link> for how the site and packages are provided.
-        The <Link href="/privacy/">privacy policy</Link>,{' '}
-        <Link href="/contributing/">contributor agreement</Link> and{' '}
-        <Link href="/third-party-notices/">third-party notices</Link> are there too.
+        Acviss is the design system of Acviss Technologies, designed and built by Roghith JM.
       </p>
       <H2>Where it lives</H2>
       <p>
-        The source is on <a href={GITHUB}>GitHub</a>. The packages are on npm under the{' '}
-        <code>@acviss</code> name.
+        The source is on <a href={GITHUB}>GitHub</a>.
       </p>
     </PageFrame>
   );

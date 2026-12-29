@@ -2,10 +2,10 @@
   "name": "@acviss/site",
   "private": true,
   "version": "0.0.3",
-  "description": "The Acviss Design System website: home page, docs and licence.",
+  "description": "The Acviss Design System website: home page, docs.",
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/gen-legal.mjs && next build && node scripts/gen-ai.mjs && node scripts/gen-design.mjs",
+    "build": "next build && node scripts/gen-ai.mjs && node scripts/gen-design.mjs",
     "typecheck": "tsc --noEmit",
     "start": "npx serve out"
   },

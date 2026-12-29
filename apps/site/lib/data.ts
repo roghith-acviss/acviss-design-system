@@ -11,7 +11,6 @@ export const SEARCH_ITEMS = [
   { label: 'Components', hint: 'Browse by family', href: '/#components' },
   { label: 'Every state', hint: 'Hover, focus, pressed', href: '/#states' },
   { label: 'Examples', hint: 'Real screens', href: '/#examples' },
-  { label: 'Licence', hint: 'Free to use and modify', href: '/licence/' },
 ];
 export const CHAPTERS = [
   ['hero', 'Start'],

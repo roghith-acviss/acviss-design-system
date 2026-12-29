@@ -17,14 +17,14 @@ export const metadata: Metadata = {
   authors: [{ name: 'Roghith JM' }],
   creator: 'Roghith JM',
   description:
-    'A design system that is the same in Figma and in code. Tokens, icons, React components and web components, free to use and modify.',
+    'A design system that is the same in Figma and in code. Tokens, icons, React components and web components.',
   openGraph: {
     type: 'website',
     siteName: 'Acviss Design System',
     images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: 'Acviss Design System' }],
     title: 'Acviss Design System',
     description:
-      'A design system that is the same in Figma and in code. Tokens, icons, React components and web components, free to use and modify.',
+      'A design system that is the same in Figma and in code. Tokens, icons, React components and web components.',
   },
   alternates: { canonical: './' },
   twitter: {
