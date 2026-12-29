@@ -5,6 +5,7 @@ import { H2 } from '../parts';
 import PageFrame from '../PageFrame';
 import { Toast } from '../../ui';
 import { GITHUB } from '@/lib/base';
+import { NotPublished } from '../parts';
 import { COMPONENT_LIST } from '@/lib/docs';
 
 const INSTALL = 'npm install @acviss/react @acviss/tokens';
@@ -56,6 +57,7 @@ export function DocsHome() {
         Install them, or start from the library, and ship screens that stay on system.
       </p>
       <div className="dx-start">
+        <NotPublished />
         <div className="dx-install">
           <code>{INSTALL}</code>
           <CopyButton text={INSTALL} />

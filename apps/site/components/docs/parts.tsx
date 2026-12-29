@@ -121,6 +121,13 @@ export const Note = ({ children }: { children: ReactNode }) => (
   <div className="dx-note">{children}</div>
 );
 
+/** Shown with every install command until the packages are on npm. */
+export const NotPublished = () => (
+  <Note>
+    Not published yet. The @acviss packages are not on npm, so this command will not work.
+  </Note>
+);
+
 /** A short "why we chose this" note, shown under the intro of a foundation page. */
 export const Why = ({ children }: { children: ReactNode }) => (
   <aside className="dx-why" aria-label="Why we chose this">

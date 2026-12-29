@@ -4,6 +4,8 @@ The Acviss React component library: typed React components styled with the Acvis
 
 ## Install
 
+> Not published yet. This package is not on npm, so the command below will not work.
+
 ```sh
 npm install @acviss/react
 ```

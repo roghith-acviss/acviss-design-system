@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import CodeBlock from '../CodeBlock';
-import { H2, Note, PageHead } from '../parts';
+import { H2, Note, NotPublished, PageHead } from '../parts';
 import PageFrame from '../PageFrame';
 import { FIGMA_COMMUNITY_URL, GITHUB, SITE_URL } from '@/lib/base';
 
@@ -129,6 +129,7 @@ const WebSetup = () => (
       This package is in beta. It has all thirty-six components, with no dark mode yet. Picking a
       date range is the one thing only the React library does for now.
     </Note>
+    <NotPublished />
     <CodeBlock lang="bash" code={`npm install @acviss/web`} />
     <p>
       Import the components and the two stylesheets once, at the start of your app. The first
@@ -167,6 +168,7 @@ export function Develop() {
       ]}
     >
       <H2>Install</H2>
+      <NotPublished />
       <CodeBlock lang="bash" code={`npm install @acviss/react @acviss/tokens react react-dom`} />
       <p>
         You need React 18 or newer. The icons package, <code>@acviss/icons</code>, installs with the
@@ -294,6 +296,7 @@ export class AcSwitchAccessor implements ControlValueAccessor {
         This package is in beta. It has six components so far, with no dark mode yet. Use the React
         library for anything not listed here.
       </Note>
+      <NotPublished />
       <CodeBlock lang="bash" code={`npm install @acviss/web`} />
       <H2>Use in plain HTML</H2>
       <p>

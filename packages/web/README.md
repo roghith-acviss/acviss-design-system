@@ -6,6 +6,8 @@ Status: beta. Thirty-six components: Button, Text field, Text area, Search field
 
 ## Install
 
+> Not published yet. This package is not on npm, so the command below will not work.
+
 ```bash
 npm install @acviss/web
 ```
