@@ -7,8 +7,8 @@ Docs: https://roghith002.github.io/acviss-design-system/docs/
 
 ## Packages
 
-| Package           | Purpose                                                        |
-| ----------------- | -------------------------------------------------------------- |
+| Package          | Purpose                                                        |
+| ---------------- | -------------------------------------------------------------- |
 | `@acviss/tokens` | Colour, typography, spacing, radius, elevation and grid tokens |
 | `@acviss/icons`  | Icon components wrapping Phosphor Icons                        |
 | `@acviss/react`  | React components                                               |

@@ -154,7 +154,11 @@ export default function DocsShell({ children }: { children: React.ReactNode }) {
           <i />
         </button>
         <a className="dx-top__brand" href={asset('/docs/')} aria-label="Acviss Design System, home">
-          <img src={asset('/brand/logo-full.png')} alt="Acviss, Building Trust" style={{ height: 36, width: 'auto' }} />
+          <img
+            src={asset('/brand/logo-full.png')}
+            alt="Acviss, Building Trust"
+            style={{ height: 36, width: 'auto' }}
+          />
           <span>Docs</span>
         </a>
         <div className="dx-top__right">

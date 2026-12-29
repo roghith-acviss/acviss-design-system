@@ -405,8 +405,8 @@ function Develop() {
       </div>
       <pre>
         <span className="c">$ </span>pnpm add @acviss/react @acviss/tokens{'\n\n'}
-        <span className="k">import</span>{' '}
-        <span className="s">{"'@acviss/tokens/tokens.css'"}</span>;{'\n'}
+        <span className="k">import</span> <span className="s">{"'@acviss/tokens/tokens.css'"}</span>
+        ;{'\n'}
         <span className="k">import</span> {'{ Button }'} <span className="k">from</span>{' '}
         <span className="s">{"'@acviss/react'"}</span>;{'\n\n'}
         {'<'}

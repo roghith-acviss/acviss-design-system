@@ -443,8 +443,8 @@ export default function ColourPlayground() {
                 </button>
               ))}
             <small>
-              Secondary and tertiary are not part of Acviss yet, so they only show here. To use
-              them in your own product, add them in your code and in Figma.
+              Secondary and tertiary are not part of Acviss yet, so they only show here. To use them
+              in your own product, add them in your code and in Figma.
             </small>
           </div>
           {low.length > 0 && (

@@ -1561,8 +1561,8 @@ export function Icons() {
       <p>
         An icon is small, but the thing a person taps or clicks should not be. Put every icon that
         can be pressed inside a button of at least 32px, and make it 40px or more where you can. The
-        icon buttons in Acviss are 32, 40 and 48px for this reason. Leave space between
-        neighbouring icon buttons so a finger can pick one.
+        icon buttons in Acviss are 32, 40 and 48px for this reason. Leave space between neighbouring
+        icon buttons so a finger can pick one.
       </p>
       <H2>Do not rely on the icon</H2>
       <p>

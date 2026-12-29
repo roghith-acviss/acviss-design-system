@@ -18,17 +18,17 @@ This document identifies those materials and where to find their licences. It do
 
 The list below was checked against the package manifests and installed packages for version 1.0. "Shipped" means the material is installed with a Acviss package. "Website only" means it is used to build the Acviss website and is not part of the packages.
 
-| Material                                                                | Used for                                      | Licence                                | Where                                        |
-| ----------------------------------------------------------------------- | --------------------------------------------- | -------------------------------------- | -------------------------------------------- |
-| Phosphor Icons (@phosphor-icons/react)                                  | Icons                                         | MIT                                    | Shipped with @acviss/icons                  |
+| Material                                                                | Used for                                      | Licence                                | Where                                      |
+| ----------------------------------------------------------------------- | --------------------------------------------- | -------------------------------------- | ------------------------------------------ |
+| Phosphor Icons (@phosphor-icons/react)                                  | Icons                                         | MIT                                    | Shipped with @acviss/icons                 |
 | Nunito Sans (@fontsource-variable/nunito-sans)                          | Typeface                                      | SIL Open Font License 1.1              | Shipped with @acviss/react and @acviss/web |
-| Radix UI Primitives (@radix-ui/react-dialog, react-tabs, react-tooltip) | Accessible dialog, tabs and tooltip behaviour | MIT                                    | Shipped with @acviss/react                  |
-| Lit (lit)                                                               | Web components                                | BSD-3-Clause                           | Shipped with @acviss/web                    |
-| Roboto Mono (@fontsource/roboto-mono)                                   | Code typeface                                 | SIL Open Font License 1.1              | Website only                                 |
-| Next.js (next)                                                          | Website framework                             | MIT                                    | Website only                                 |
-| React and React DOM (react, react-dom)                                  | Website framework                             | MIT                                    | Website only                                 |
-| GSAP (gsap)                                                             | Website animation                             | GreenSock Standard "no charge" licence | Website only                                 |
-| three.js (three)                                                        | Website graphics                              | MIT                                    | Website only                                 |
+| Radix UI Primitives (@radix-ui/react-dialog, react-tabs, react-tooltip) | Accessible dialog, tabs and tooltip behaviour | MIT                                    | Shipped with @acviss/react                 |
+| Lit (lit)                                                               | Web components                                | BSD-3-Clause                           | Shipped with @acviss/web                   |
+| Roboto Mono (@fontsource/roboto-mono)                                   | Code typeface                                 | SIL Open Font License 1.1              | Website only                               |
+| Next.js (next)                                                          | Website framework                             | MIT                                    | Website only                               |
+| React and React DOM (react, react-dom)                                  | Website framework                             | MIT                                    | Website only                               |
+| GSAP (gsap)                                                             | Website animation                             | GreenSock Standard "no charge" licence | Website only                               |
+| three.js (three)                                                        | Website graphics                              | MIT                                    | Website only                               |
 
 Licence texts: Phosphor Icons at https://github.com/phosphor-icons/homepage, Nunito Sans at https://github.com/Fonthausen/NunitoSans, and GSAP at https://gsap.com/standard-license. The other materials publish their licence text in their package or repository.
 

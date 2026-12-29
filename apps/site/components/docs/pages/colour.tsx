@@ -274,9 +274,9 @@ export function Colour() {
       ]}
     >
       <p>
-        Acviss colour has two layers. Ramps are the raw shades. Roles give a shade a job.
-        Components use roles, never raw shades, so changing a role re-colours everything that uses
-        it. To try your own brand colours, open the{' '}
+        Acviss colour has two layers. Ramps are the raw shades. Roles give a shade a job. Components
+        use roles, never raw shades, so changing a role re-colours everything that uses it. To try
+        your own brand colours, open the{' '}
         <Link href="/docs/foundations/theming/">Colour playground</Link>.
       </p>
       <Why>

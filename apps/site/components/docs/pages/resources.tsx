@@ -52,16 +52,11 @@ export function About() {
           ['@acviss/tokens', 'Colour, type, spacing, radius and shadow tokens as CSS variables.'],
           ['@acviss/icons', 'The icon set, as React components.'],
           ['@acviss/react', 'The components, built on the tokens and icons.'],
-          [
-            '@acviss/web',
-            'The same components as web components, for plain HTML, Vue or Angular.',
-          ],
+          ['@acviss/web', 'The same components as web components, for plain HTML, Vue or Angular.'],
         ]}
       />
       <H2>Who makes it</H2>
-      <p>
-        Acviss is the design system of Acviss Technologies, designed and built by Roghith JM.
-      </p>
+      <p>Acviss is the design system of Acviss Technologies, designed and built by Roghith JM.</p>
       <H2>Where it lives</H2>
       <p>
         The source is on <a href={GITHUB}>GitHub</a>.
@@ -192,8 +187,8 @@ export function WhyAcviss() {
         Acviss, because we have no data on either yet.
       </p>
       <p>
-        Acviss is new. It is on version 0.x and maintained by one person, so things can still
-        change between releases, and every change is written up in{' '}
+        Acviss is new. It is on version 0.x and maintained by one person, so things can still change
+        between releases, and every change is written up in{' '}
         <Link href="/docs/resources/whats-new/">What’s new</Link>. We aim for WCAG 2.2 level AA and
         test towards it, but the system has not had an independent accessibility audit. Read more on
         the <Link href="/docs/guidelines/accessibility/">Accessibility</Link> page and in{' '}
@@ -455,8 +450,8 @@ export function Contact() {
       scene="contact"
     >
       <p>
-        Acviss is maintained by one person, so replies can take a few days. GitHub is the best
-        place to ask, because other people can see the answer too.
+        Acviss is maintained by one person, so replies can take a few days. GitHub is the best place
+        to ask, because other people can see the answer too.
       </p>
       <H2>Ways to get in touch</H2>
       <Table

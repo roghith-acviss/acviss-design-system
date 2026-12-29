@@ -20,9 +20,8 @@ export function Overview() {
         desc="One system for the way your team designs, builds and ships. Tokens, icons, React components and web components, the same in Figma and in code."
       />
       <p>
-        Acviss gives you ready-made components and the design tokens behind them. Every screen
-        looks and behaves the same in Figma and in React, because both are built from the same
-        values.
+        Acviss gives you ready-made components and the design tokens behind them. Every screen looks
+        and behaves the same in Figma and in React, because both are built from the same values.
       </p>
       <H2>Start here</H2>
       <div className="dx-cards">
@@ -60,8 +59,8 @@ export function Overview() {
         and a developer can talk about “primary” or “space-16” and mean the same thing.
       </p>
       <Note>
-        Status. Acviss 0.4.0 is on npm as <code>@acviss/react</code>, <code>@acviss/tokens</code>
-        , <code>@acviss/icons</code> and <code>@acviss/web</code>. It is still early, so expect
+        Status. Acviss 0.4.0 is on npm as <code>@acviss/react</code>, <code>@acviss/tokens</code>,{' '}
+        <code>@acviss/icons</code> and <code>@acviss/web</code>. It is still early, so expect
         changes between versions.
       </Note>
       <p>
@@ -170,9 +169,8 @@ export function Develop() {
       <H2>Install</H2>
       <CodeBlock lang="bash" code={`npm install @acviss/react @acviss/tokens react react-dom`} />
       <p>
-        You need React 18 or newer. The icons package, <code>@acviss/icons</code>, installs with
-        the components. If you use pnpm or yarn, use their install command with the same package
-        names.
+        You need React 18 or newer. The icons package, <code>@acviss/icons</code>, installs with the
+        components. If you use pnpm or yarn, use their install command with the same package names.
       </p>
       <H2>Load the styles</H2>
       <p>
@@ -355,8 +353,8 @@ export class AcSwitchAccessor implements ControlValueAccessor {
       </p>
       <H2>Use with Tailwind</H2>
       <p>
-        Acviss does not need Tailwind, but the two work together. Load the Acviss tokens, then
-        point Tailwind’s theme at the role variables. Classes such as <code>bg-primary</code> and{' '}
+        Acviss does not need Tailwind, but the two work together. Load the Acviss tokens, then point
+        Tailwind’s theme at the role variables. Classes such as <code>bg-primary</code> and{' '}
         <code>rounded-md</code> then use Acviss values, and they follow any colour change you make.
       </p>
       <p>Tailwind 4. Add this to your main stylesheet:</p>
@@ -476,8 +474,8 @@ export function AiReady() {
                 <a href={`${SITE_URL}/DESIGN.md`}>DESIGN.md</a>
               </th>
               <td>
-                How Acviss looks and behaves in one file: principles, colour, type, spacing,
-                states, accessibility and writing rules.
+                How Acviss looks and behaves in one file: principles, colour, type, spacing, states,
+                accessibility and writing rules.
               </td>
             </tr>
             <tr>
