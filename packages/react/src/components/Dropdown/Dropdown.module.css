@@ -1,0 +1,237 @@
+.anchor {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  width: fit-content;
+  font-family: var(--ac-font-family);
+}
+/* Inside a Select the anchor is full width. */
+:global(.ac-root) > .anchor,
+.anchor.full {
+  width: 100%;
+}
+
+.popup {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + var(--ac-space-4));
+  inset-inline-start: 0;
+  box-sizing: border-box;
+  background: var(--ac-color-surface-container-lowest);
+  border: var(--ac-border-width-default) solid var(--ac-color-outline-2);
+  border-radius: var(--ac-radius-xs);
+  box-shadow: var(--ac-shadow-down-lg);
+  overflow: hidden;
+}
+.popupUp {
+  top: auto;
+  bottom: calc(100% + var(--ac-space-4));
+}
+.popupMin {
+  min-width: 100%;
+  width: max-content;
+}
+
+/* ---------- Menu list (Button, Chip and Checkbox dropdowns) ---------- */
+.list {
+  display: flex;
+  flex-direction: column;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--ac-space-8);
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0 var(--ac-space-10);
+  border: 0;
+  box-shadow: inset 0 -1px 0 var(--ac-color-outline-2);
+  background: transparent;
+  text-align: start;
+  font: inherit;
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  color: var(--ac-color-on-surface);
+  cursor: pointer;
+}
+.md .item {
+  min-height: 48px;
+}
+.item:last-child {
+  box-shadow: none;
+}
+.sm .item {
+  min-height: 40px;
+  padding: 0 var(--ac-space-10);
+}
+.item:hover:not(:disabled),
+.item:focus-visible {
+  background: var(--ac-color-primary-a10);
+  outline: none;
+}
+.itemSelected {
+  background: var(--ac-color-primary-a10);
+  font-weight: var(--ac-font-weight-medium);
+}
+.item:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.itemLabel {
+  flex: 1;
+  min-width: 0;
+}
+.leading {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: var(--ac-size-icon-lg);
+  height: var(--ac-size-icon-lg);
+}
+
+/* ---------- Checkbox + caret ---------- */
+.checkboxRow {
+  flex-direction: row;
+  align-items: center;
+  gap: 2px;
+  padding: var(--ac-space-8) 0;
+}
+.miniCaret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ac-size-icon-sm);
+  height: var(--ac-size-icon-lg);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ac-color-on-surface-variant);
+  border-radius: var(--ac-radius-2xs);
+  cursor: pointer;
+}
+.miniCaret:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--ac-border-width-focus-ring) var(--ac-color-focus-ring);
+}
+.miniCaret:disabled {
+  cursor: not-allowed;
+}
+
+/* ---------- Select field ---------- */
+.trigger {
+  cursor: pointer;
+  justify-content: space-between;
+  padding-inline-start: calc(var(--ac-space-10) - var(--ac-border-width-default));
+}
+.triggerMulti {
+  padding-block: calc(var(--ac-space-8) - var(--ac-border-width-default));
+}
+.value {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ac-space-8);
+  min-width: 0;
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  color: var(--ac-color-on-surface);
+}
+.placeholder {
+  color: var(--ac-color-on-surface-variant);
+}
+.single {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ac-space-8);
+}
+.caret {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: var(--ac-color-on-surface-variant);
+}
+.listbox {
+  width: 100%;
+  max-height: 240px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--ac-space-8);
+  box-sizing: border-box;
+  min-height: 48px;
+  padding-block: var(--ac-space-12);
+  padding-inline-end: var(--ac-space-10);
+  box-shadow: inset 0 -1px 0 var(--ac-color-outline-2);
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  color: var(--ac-color-on-surface);
+  cursor: pointer;
+}
+.option:last-child {
+  box-shadow: none;
+}
+.option[data-active] {
+  background: var(--ac-color-primary-a10);
+}
+.optionSelected {
+  font-weight: var(--ac-font-weight-medium);
+}
+.option[aria-disabled='true'] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.tick {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--ac-color-on-surface-variant);
+  border-radius: var(--ac-radius-2xs);
+  background: var(--ac-color-surface-container-lowest);
+  color: var(--ac-color-on-primary);
+}
+.tickOn {
+  background: var(--ac-color-primary);
+  border-color: var(--ac-color-primary);
+}
+.expand {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ac-color-on-surface-variant);
+  cursor: pointer;
+}
+
+.search {
+  flex: 1;
+  min-width: 80px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  color: var(--ac-color-on-surface);
+}
+.search::placeholder {
+  color: var(--ac-color-on-surface-variant);
+}
+.searchClosed {
+  cursor: pointer;
+}
+.empty {
+  padding: var(--ac-space-14);
+  font-size: var(--ac-text-body-md-size);
+  color: var(--ac-color-on-surface-variant);
+}

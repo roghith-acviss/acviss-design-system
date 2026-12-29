@@ -1,0 +1,228 @@
+.root {
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--ac-radius-xs);
+  font-family: var(--ac-font-family);
+  box-shadow: var(--ac-shadow-down-lg);
+}
+.stripe {
+  width: 4px;
+  flex-shrink: 0;
+}
+.body {
+  display: flex;
+  flex: 1;
+  gap: var(--ac-space-12);
+  padding: var(--ac-space-20);
+  min-width: 0;
+}
+.top .body {
+  flex-direction: column;
+  gap: var(--ac-space-4);
+}
+.top .head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ac-space-4);
+  flex: 1;
+  min-width: 0;
+}
+.main {
+  display: flex;
+  flex: 1;
+  gap: var(--ac-space-12);
+  min-width: 0;
+}
+.leftLayout {
+  display: flex;
+  flex: 1;
+  gap: var(--ac-space-12);
+  min-width: 0;
+}
+.heading {
+  font-size: var(--ac-text-body-lg-size);
+  line-height: var(--ac-text-body-lg-line-height);
+  font-weight: var(--ac-text-body-lg-weight-emphasized);
+  margin: 0;
+}
+.message {
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  margin: 0;
+}
+.actions {
+  display: flex;
+  gap: var(--ac-space-12);
+  margin-top: var(--ac-space-12);
+}
+.icon {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+.close {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-self: flex-start;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+  border-radius: var(--ac-radius-xs);
+}
+.close:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--ac-border-width-focus-ring) var(--ac-color-focus-ring);
+}
+
+/* Tonal */
+.tonal .body {
+  /* The 1px border is inside the box in Figma, so take it off the padding. */
+  padding: calc(var(--ac-space-20) - var(--ac-border-width-default));
+}
+.tonal {
+  border: var(--ac-border-width-default) solid var(--ac-color-outline-1);
+  color: var(--ac-color-on-surface);
+}
+.tonal .message {
+  color: var(--ac-color-on-surface-variant);
+}
+.tonal.neutral {
+  background: var(--ac-color-surface);
+}
+.tonal.neutral .stripe {
+  background: var(--ac-color-on-surface);
+}
+.tonal.neutral .icon {
+  color: var(--ac-color-on-surface);
+}
+.tonal.success {
+  background: var(--ac-color-success-container);
+}
+.tonal.success .stripe,
+.tonal.success .icon {
+  background: none;
+  color: var(--ac-color-success);
+}
+.tonal.success .stripe {
+  background: var(--ac-color-success);
+}
+.tonal.warning {
+  background: var(--ac-color-warning-container);
+}
+.tonal.warning .icon {
+  /* The bright warning amber is only about 2:1 against the pale background, so the icon uses the dark amber (about 5.7:1). */
+  color: var(--ac-color-on-warning-container);
+}
+.tonal.warning .stripe {
+  background: var(--ac-color-warning);
+}
+.tonal.error {
+  background: var(--ac-color-error-container);
+}
+.tonal.error .icon {
+  color: var(--ac-color-error);
+}
+.tonal.error .stripe {
+  background: var(--ac-color-error);
+}
+.tonal.info {
+  background: var(--ac-color-info-container);
+}
+.tonal.info .icon {
+  color: var(--ac-color-info);
+}
+.tonal.info .stripe {
+  background: var(--ac-color-info);
+}
+
+/* Filled: solid colour, no stripe */
+.filled .stripe {
+  display: none;
+}
+.filled.neutral {
+  background: var(--ac-color-on-surface);
+  color: var(--ac-color-surface-container-lowest);
+}
+.filled.success {
+  background: var(--ac-color-success);
+  color: var(--ac-color-on-success);
+}
+.filled.warning {
+  background: var(--ac-color-warning);
+  color: var(--ac-color-on-warning);
+}
+.filled.error {
+  background: var(--ac-color-error);
+  color: var(--ac-color-on-error);
+}
+.filled.info {
+  background: var(--ac-color-info);
+  color: var(--ac-color-on-info);
+}
+
+/* Colours for the action buttons, one set per status (as in the Figma file). */
+.neutral {
+  --alert-solid: var(--ac-color-on-surface);
+  --alert-on-solid: var(--ac-color-surface-container-lowest);
+  --alert-soft: var(--ac-color-surface);
+  --alert-on-soft: var(--ac-color-on-surface);
+}
+.success {
+  --alert-solid: var(--ac-color-success);
+  --alert-on-solid: var(--ac-color-on-success);
+  --alert-soft: var(--ac-color-success-container);
+  --alert-on-soft: var(--ac-color-on-success-container);
+}
+.warning {
+  --alert-solid: var(--ac-color-warning);
+  --alert-on-solid: var(--ac-color-on-warning);
+  --alert-soft: var(--ac-color-warning-container);
+  --alert-on-soft: var(--ac-color-on-warning-container);
+}
+.error {
+  --alert-solid: var(--ac-color-error);
+  --alert-on-solid: var(--ac-color-on-error);
+  --alert-soft: var(--ac-color-error-container);
+  --alert-on-soft: var(--ac-color-on-error-container);
+}
+.info {
+  --alert-solid: var(--ac-color-info);
+  --alert-on-solid: var(--ac-color-on-info);
+  --alert-soft: var(--ac-color-info-container);
+  --alert-on-soft: var(--ac-color-on-info-container);
+}
+.tonal .close {
+  color: var(--ac-color-on-surface-variant);
+}
+.tonal .actions > :first-child {
+  background: var(--alert-solid);
+  border-color: transparent;
+  color: var(--alert-on-solid);
+}
+.tonal .actions > :not(:first-child) {
+  background: var(--ac-color-surface-container-lowest);
+  border-color: var(--ac-color-outline-2);
+  color: var(--alert-solid);
+}
+.tonal.warning .actions > :not(:first-child) {
+  color: var(--ac-color-on-warning-container);
+}
+.filled .actions > :first-child {
+  background: var(--alert-soft);
+  border-color: transparent;
+  color: var(--alert-on-soft);
+}
+.filled .actions > :not(:first-child) {
+  background: transparent;
+  border-color: var(--alert-soft);
+  color: var(--alert-on-solid);
+}

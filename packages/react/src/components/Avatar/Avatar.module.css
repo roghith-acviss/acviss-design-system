@@ -1,0 +1,94 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: var(--ac-radius-full);
+  background: var(--ac-color-primary-container);
+  border: var(--ac-border-width-default) solid var(--ac-color-primary-a30);
+  color: var(--ac-color-primary);
+  font-family: var(--ac-font-family);
+  font-weight: var(--ac-font-weight-semibold);
+  box-sizing: border-box;
+}
+.lg {
+  width: 48px;
+  height: 48px;
+  font-size: var(--ac-text-heading-sm-size);
+  line-height: var(--ac-text-heading-sm-line-height);
+  font-weight: var(--ac-text-heading-sm-weight-emphasized);
+}
+.md {
+  width: 40px;
+  height: 40px;
+  font-size: var(--ac-text-title-lg-size);
+  line-height: var(--ac-text-title-lg-line-height);
+}
+.sm {
+  width: 32px;
+  height: 32px;
+  font-size: var(--ac-text-title-md-size);
+  line-height: var(--ac-text-title-md-line-height);
+}
+.image {
+  border: 0;
+  background: var(--ac-color-surface-container-high);
+}
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.labelled {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ac-space-8);
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.name {
+  font-size: var(--ac-text-title-md-size);
+  line-height: var(--ac-text-title-md-line-height);
+  font-weight: var(--ac-font-weight-semibold);
+  color: var(--ac-color-on-surface);
+}
+.secondary {
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  color: var(--ac-color-on-surface-variant);
+}
+
+.group {
+  display: inline-flex;
+  align-items: center;
+}
+.group > * + * {
+  margin-inline-start: -12px;
+}
+.group > * {
+  border: 2px solid var(--ac-color-surface-container-low);
+}
+
+/* Smaller avatars use smaller name lines (Large 48 / Medium 40 / Small 32 in the Figma file). */
+.labelledMd .name,
+.labelledSm .name {
+  font-size: var(--ac-text-title-sm-size);
+  line-height: 20px;
+}
+.labelledMd .secondary,
+.labelledSm .secondary {
+  font-size: var(--ac-text-body-sm-size);
+  line-height: 18px;
+}
+.labelledSm .name {
+  line-height: 16px;
+}
+.labelledSm .secondary {
+  line-height: var(--ac-text-caption-md-line-height);
+}

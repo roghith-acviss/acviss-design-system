@@ -1,0 +1,95 @@
+.root {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--ac-space-4);
+  font-family: var(--ac-font-family);
+}
+.label {
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  font-weight: var(--ac-font-weight-medium);
+  color: var(--ac-color-on-surface);
+}
+.row {
+  display: inline-flex;
+  align-items: stretch;
+  box-sizing: border-box;
+  height: var(--ac-size-control-lg);
+  border: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
+  border-radius: var(--ac-radius-xs);
+  background: var(--ac-color-surface-container-lowest);
+  overflow: hidden;
+  transition: box-shadow 120ms ease;
+}
+.row:focus-within {
+  box-shadow: 0 0 0 var(--ac-border-width-focus-ring) var(--ac-color-primary-a40);
+  border-color: var(--ac-color-primary);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: var(--ac-color-surface-container-lowest);
+  color: var(--ac-color-primary);
+  cursor: pointer;
+}
+.btn:hover:not(:disabled) {
+  background: var(--ac-color-primary-container);
+}
+.btn:active:not(:disabled) {
+  background: var(--ac-color-primary-a10);
+}
+.btn:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 var(--ac-border-width-strong) var(--ac-color-primary);
+}
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+.input {
+  width: 66px;
+  box-sizing: border-box;
+  padding: 0 var(--ac-space-10);
+  margin: 0;
+  border: 0;
+  border-inline: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
+  outline: none;
+  background: transparent;
+  text-align: center;
+  font: inherit;
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  font-weight: var(--ac-font-weight-medium);
+  color: var(--ac-color-on-surface);
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+.input::-webkit-outer-spin-button,
+.input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.supporting {
+  margin: 0;
+  font-size: var(--ac-text-body-sm-size);
+  line-height: var(--ac-text-body-sm-line-height);
+  color: var(--ac-color-on-surface-variant);
+}
+.error .row {
+  border-color: var(--ac-color-error);
+}
+.error .input {
+  background: var(--ac-color-error-container);
+  border-inline-color: var(--ac-color-error);
+}
+.error .supporting {
+  color: var(--ac-color-error);
+}
+.disabled {
+  opacity: 0.6;
+}

@@ -1,0 +1,11 @@
+.overlay {
+  inset: 0;
+  background: var(--ac-color-scrim);
+  backdrop-filter: blur(2px);
+}
+.fixed {
+  position: fixed;
+}
+.absolute {
+  position: absolute;
+}

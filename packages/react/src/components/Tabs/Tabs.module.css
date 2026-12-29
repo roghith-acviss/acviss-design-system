@@ -1,0 +1,130 @@
+.list {
+  display: flex;
+  font-family: var(--ac-font-family);
+}
+.expand {
+  width: 100%;
+}
+.expand .tab {
+  flex: 1;
+}
+.underline.list {
+  border-bottom: 2px solid var(--ac-color-outline-3);
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ac-space-6);
+  box-sizing: border-box;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  color: var(--ac-color-on-surface-variant);
+  font-weight: var(--ac-font-weight-medium);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 120ms ease;
+}
+.lg {
+  height: 56px;
+  padding: 0 var(--ac-space-12);
+  font-size: var(--ac-text-title-md-size);
+  line-height: var(--ac-text-title-md-line-height);
+}
+.sm {
+  height: 40px;
+  padding: 0 var(--ac-space-10);
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+}
+.tab[data-state='active'] {
+  font-weight: var(--ac-font-weight-semibold);
+}
+.tab:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.tab:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ac-color-primary-a40);
+  border-radius: var(--ac-radius-xs);
+}
+/* A click is not keyboard use, so no ring after a pointer press. */
+.tab[data-pointer]:focus-visible {
+  box-shadow: none;
+}
+
+/* Underline */
+.underline .tab {
+  margin-bottom: -2px;
+  border-bottom: 2px solid transparent;
+}
+.underline .tab[data-state='active'] {
+  color: var(--ac-color-primary);
+  border-bottom-color: var(--ac-color-primary);
+}
+.underline .tab:hover:not(:disabled):not([data-state='active']) {
+  background: var(--ac-color-surface-container-high);
+}
+.underline .tab:active:not(:disabled):not([data-state='active']) {
+  background: var(--ac-color-control-track);
+}
+
+/* Tonal */
+.tonal.list,
+.filled.list {
+  gap: var(--ac-space-4);
+}
+.tonal .tab,
+.filled .tab {
+  border: var(--ac-border-width-default) solid var(--ac-color-primary);
+  border-radius: var(--ac-radius-xs);
+}
+.tonal .tab[data-state='active'] {
+  background: var(--ac-color-primary-container);
+  color: var(--ac-color-primary);
+}
+.tonal .tab:hover:not(:disabled):not([data-state='active']) {
+  background: var(--ac-color-primary-container);
+}
+
+/* Filled */
+.filled .tab {
+  background: var(--ac-color-surface-container-lowest);
+}
+.filled .tab[data-state='active'] {
+  background: var(--ac-color-primary);
+  color: var(--ac-color-on-primary);
+}
+.filled .tab:hover:not(:disabled):not([data-state='active']) {
+  background: var(--ac-color-primary-container);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 var(--ac-space-4);
+  border-radius: var(--ac-radius-full);
+  background: var(--ac-color-primary);
+  color: var(--ac-color-on-primary);
+  font-size: var(--ac-text-body-sm-size);
+  line-height: 18px;
+  font-weight: var(--ac-font-weight-regular);
+}
+.filled .tab[data-state='active'] .badge {
+  background: var(--ac-color-on-primary);
+  color: var(--ac-color-primary);
+}
+.panel {
+  outline: none;
+}
+.panel:focus-visible {
+  box-shadow: 0 0 0 2px var(--ac-color-primary-a40);
+  border-radius: var(--ac-radius-xs);
+}

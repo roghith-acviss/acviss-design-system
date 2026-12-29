@@ -1,0 +1,97 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ac-space-4);
+  font-family: var(--ac-font-family);
+  width: 100%;
+}
+.labelRow {
+  display: flex;
+  align-items: center;
+  gap: var(--ac-space-4);
+}
+.label {
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  font-weight: var(--ac-font-weight-medium);
+  color: var(--ac-color-on-surface);
+}
+.info {
+  display: inline-flex;
+  color: var(--ac-color-on-surface-variant);
+}
+.supporting {
+  margin: 0;
+  font-size: var(--ac-text-body-sm-size);
+  line-height: var(--ac-text-body-sm-line-height);
+  color: var(--ac-color-on-surface-variant);
+}
+.error .supporting {
+  color: var(--ac-color-error);
+}
+
+/* The bordered box that holds the input. Shared by Text Field, Text Area, Chip Input and Search Field. */
+.box {
+  display: flex;
+  align-items: center;
+  gap: var(--ac-space-10);
+  box-sizing: border-box;
+  width: 100%;
+  /* 48px in Figma: the 1px border is inside the box (12 + 24 + 12, or 14 + 20 + 14). */
+  min-height: 48px;
+  padding: calc(var(--ac-space-12) - var(--ac-border-width-default))
+    calc(var(--ac-space-10) - var(--ac-border-width-default));
+  background: var(--ac-color-surface-container-lowest);
+  border: var(--ac-border-width-default) solid var(--ac-color-outline-strong);
+  border-radius: var(--ac-radius-xs);
+  transition:
+    box-shadow 120ms ease,
+    border-color 120ms ease;
+}
+.box:focus-within {
+  border-color: var(--ac-color-primary);
+  box-shadow: 0 0 0 var(--ac-border-width-focus-ring) var(--ac-color-primary-a40);
+}
+.error .box {
+  background: var(--ac-color-error-container);
+  border-color: var(--ac-color-error);
+}
+.error .box:focus-within {
+  box-shadow: 0 0 0 var(--ac-border-width-focus-ring) var(--ac-color-error-a40);
+}
+.disabled .box {
+  cursor: not-allowed;
+  background:
+    linear-gradient(var(--ac-color-black-a4), var(--ac-color-black-a4)),
+    var(--ac-color-surface-container-lowest);
+}
+.disabled .box > * {
+  opacity: 0.6;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  font-size: var(--ac-text-body-md-size);
+  line-height: var(--ac-text-body-md-line-height);
+  color: var(--ac-color-on-surface);
+  resize: none;
+}
+.input::placeholder {
+  color: var(--ac-color-on-surface-variant);
+  opacity: 1;
+}
+.input:disabled {
+  cursor: not-allowed;
+}
+.trail {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: var(--ac-color-on-surface-variant);
+}

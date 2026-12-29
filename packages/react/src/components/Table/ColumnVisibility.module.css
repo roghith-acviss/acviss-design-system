@@ -1,0 +1,101 @@
+.root {
+  position: relative;
+  display: inline-flex;
+}
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 32px;
+  height: var(--ac-size-control-sm);
+  padding: 0;
+  border: var(--ac-border-width-default) solid transparent;
+  border-radius: var(--ac-radius-xs);
+  background: transparent;
+  color: var(--ac-color-primary);
+  cursor: pointer;
+}
+.trigger:hover,
+.triggerOpen {
+  background: var(--ac-color-primary-a10);
+}
+.trigger:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--ac-border-width-focus-ring) var(--ac-color-focus-ring);
+}
+.panel {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + var(--ac-space-4));
+  inset-inline-end: 0;
+  box-sizing: border-box;
+  width: 224px;
+  background: var(--ac-color-surface-container-lowest);
+  border: var(--ac-border-width-default) solid var(--ac-color-outline-2);
+  border-radius: var(--ac-radius-xs);
+  box-shadow: var(--ac-shadow-down-md);
+  font-size: var(--ac-text-body-sm-size);
+  line-height: var(--ac-text-body-sm-line-height);
+}
+.head {
+  margin: 0;
+  padding: var(--ac-space-8) var(--ac-space-12);
+  color: var(--ac-color-on-surface-variant);
+}
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 264px;
+  overflow-y: auto;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--ac-space-8);
+  min-height: 36px;
+  padding: 0 var(--ac-space-12);
+}
+.row:hover {
+  background: var(--ac-color-primary-a10);
+}
+.dragging {
+  opacity: 0.5;
+}
+.handle {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ac-radius-2xs);
+  background: transparent;
+  color: var(--ac-color-on-surface-variant);
+  cursor: grab;
+}
+.handle:focus-visible {
+  outline: 2px solid var(--ac-color-primary);
+}
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: var(--ac-space-8) var(--ac-space-12);
+  border-top: var(--ac-border-width-default) solid var(--ac-color-outline-2);
+}
+.foot button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: var(--ac-color-primary);
+  cursor: pointer;
+}
+.foot button:hover {
+  text-decoration: underline;
+}
+.foot button:focus-visible {
+  outline: 2px solid var(--ac-color-primary);
+  outline-offset: 2px;
+}

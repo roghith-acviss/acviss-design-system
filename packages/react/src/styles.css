@@ -1,0 +1,5 @@
+/* Entry stylesheet: font, tokens, text styles and base rules.
+   Apps import this once: import '@acviss/react/styles.css' */
+@import '@acviss/tokens/tokens.css';
+@import '@acviss/tokens/utilities.css';
+@import './styles/base.css';

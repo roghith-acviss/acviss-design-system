@@ -1,0 +1,68 @@
+import type { ReactNode } from 'react';
+import CodeBlock from '../CodeBlock';
+import { DoDont, H2, PropsTable, type Prop } from '../parts';
+import { TokensNote } from './components';
+
+/** The Usage tab body, in the same order on every component page. */
+export function DocUsage({
+  when,
+  tips,
+  doIt,
+  dont,
+  caution,
+  related,
+}: {
+  when: ReactNode;
+  tips: ReactNode[];
+  doIt: { title: string; node: ReactNode };
+  dont: { title: string; node: ReactNode };
+  caution?: { title: string; node: ReactNode };
+  related?: ReactNode;
+}) {
+  return (
+    <>
+      <H2>When to use</H2>
+      <p>{when}</p>
+      <H2>Best practices</H2>
+      <ul>
+        {tips.map((t, i) => (
+          <li key={i}>{t}</li>
+        ))}
+      </ul>
+      <DoDont
+        doIt={{ title: doIt.title, children: doIt.node }}
+        dont={{ title: dont.title, children: dont.node }}
+        caution={caution && { title: caution.title, children: caution.node }}
+      />
+      {related && (
+        <>
+          <H2>Related</H2>
+          <p>{related}</p>
+        </>
+      )}
+    </>
+  );
+}
+
+/** The Code tab body: import line, then one props table per piece. */
+export function Api({
+  names,
+  tables,
+}: {
+  names: string;
+  tables: { title: string; props: Prop[] }[];
+}) {
+  return (
+    <>
+      <H2>Import</H2>
+      <CodeBlock code={`import { ${names} } from '@acviss/react';`} />
+      {tables.map((t) => (
+        <div key={t.title}>
+          <H2>{t.title}</H2>
+          <PropsTable props={t.props} />
+        </div>
+      ))}
+      <TokensNote />
+    </>
+  );
+}
